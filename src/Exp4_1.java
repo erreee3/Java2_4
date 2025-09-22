@@ -10,7 +10,7 @@ public class Exp4_1 {
 			System.out.println("プログラムを終了します");
 			return;
 		}
-		
+	
 		String season = switch(months) {
 		case 3,4,5 -> "春";
 		case 6,7,8 -> "夏";

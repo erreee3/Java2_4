@@ -14,5 +14,4 @@ public class Exp4_2 {
 		}
 			System.out.println("最大値は" + max +  "です");
 	}
-
 }
